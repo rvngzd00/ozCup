@@ -6,7 +6,7 @@ The public routes are /az, /ru and /en. Menu, story and location are anchored se
 
 For a one-off client preview, upload the prepared `ozcup-demo.zip` or the contents of `app/dist-demo/` to [Vercel Drop](https://vercel.com/drop). Sign in to retain the deployment. Share the resulting site URL. A link can be forwarded, so only use approved sample content.
 
-For builds from Git, use the repository root (`./`) as the Vercel Root Directory. The root `vercel.json` installs the locked dependencies in `app`, runs `npm run build:demo` there and serves only `app/dist-demo`. No keys or database are required. The demo reads the sample catalog from `server/seed.js` at build time. It includes the three localized pages, menu, finder and local basket. It omits the admin panel, local edits, API, uploads and live ordering. Search indexing stays disabled.
+For builds from Git, keep the Vercel Root Directory set to `app` or `./`. Each directory has a `vercel.json` with commands and output paths relative to that directory. Leave dashboard overrides off. Both builds serve only `app/dist-demo`. No keys or database are required. The demo reads the sample catalog from `server/seed.js` at build time. It includes the three localized pages, menu, finder and local basket. It omits the admin panel, local edits, API, uploads and live ordering. Search indexing stays disabled.
 
 To rebuild and check the demo locally, run these commands from `app` after installing dependencies.
 
