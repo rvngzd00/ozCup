@@ -1,0 +1,197 @@
+.admin {
+  max-width: 950px;
+  padding: 24px;
+  margin: auto;
+}
+.admin form,
+.admin fieldset {
+  margin: 28px auto;
+  background: #fffdf9;
+  border: 1px solid var(--rule);
+  padding: clamp(16px, 4vw, 36px);
+  border-radius: 16px;
+  min-width: 0;
+}
+.admin form {
+  max-width: 455px;
+  margin-top: 12vh;
+}
+.admin h2 {
+  font-size: clamp(32px, 3vw, 60px);
+  margin: 24px 0;
+}
+.admin .toolbar,
+.adminrow,
+.admin .check,
+.savebar,
+.library,
+.admin .name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.admin .toolbar,
+.library {
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+.admin .toolbar select {
+  width: auto;
+  margin-left: auto;
+}
+.admin label {
+  display: block;
+  font-size: 14px;
+  font-weight: 650;
+  margin: 15px 0;
+}
+.admin label.check {
+  display: flex;
+}
+.admin input,
+.admin textarea,
+.admin select {
+  display: block;
+  margin-top: 6px;
+  max-width: 100%;
+}
+.admin textarea {
+  min-height: 110px;
+}
+.admin input[type='checkbox'] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--ink);
+  margin: 0;
+}
+.admin button {
+  padding: 10px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  font-weight: 650;
+  font-size: 14px;
+  min-height: 44px;
+}
+.admin .primary,
+.admin button[aria-pressed='true'] {
+  color: white;
+  background: var(--ink);
+}
+.admin button:hover {
+  border-color: var(--ink);
+}
+.admin .name {
+  border: none;
+  text-align: left;
+  padding: 9px 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.adminrow {
+  border-bottom: 1px solid var(--rule);
+}
+.admin fieldset img {
+  width: 128px;
+  border-radius: 10px;
+  margin: 12px 0;
+}
+.adminrow .name img {
+  width: 66px;
+  height: 66px;
+  margin: 0;
+}
+.adminrow small {
+  display: block;
+  margin-top: 6px;
+}
+.prices,
+.photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.photos {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.savebar {
+  position: sticky;
+  bottom: 0;
+  background: var(--paper);
+  padding: 15px 0;
+  justify-content: space-between;
+  border-top: 1px solid var(--rule);
+}
+.savebar button {
+  flex: none;
+}
+@media (max-width: 600px) {
+  .admin {
+    padding: 10px;
+  }
+  .adminrow {
+    gap: 4px;
+  }
+  .adminrow button {
+    padding: 8px 11px;
+  }
+  .adminrow .name img {
+    width: 42px;
+    height: 42px;
+  }
+  .photos {
+    display: block;
+  }
+  .admin .toolbar {
+    gap: 6px;
+  }
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.admin h3 {
+  font: inherit;
+  font-weight: bold;
+}
+.groupRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  gap: 12px;
+  align-items: end;
+  border-bottom: 1px solid var(--rule);
+}
+.attention {
+  color: #87461f;
+  font-size: 12px;
+  font-weight: 450;
+}
+@media (max-width: 800px) {
+  .groupRow {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .groupRow {
+    display: block;
+  }
+  .adminrow .name img {
+    display: none;
+  }
+  .adminrow .name {
+    display: block;
+  }
+  .prices {
+    gap: 5px;
+  }
+  .prices input[type='number'] {
+    padding: 6px;
+  }
+  .admin .toolbar {
+    gap: 6px;
+  }
+}

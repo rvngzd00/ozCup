@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-demo/
+.server-demo/
+test-results/
+.DS_Store
+.server/
+.playwright-home/
+
+.local/
+.env*
+!.env.example

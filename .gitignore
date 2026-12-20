@@ -1,0 +1,12 @@
+.reference/
+.DS_Store
+.vercel/
+/*.zip
+/Coffee_Society_Development_Pack/
+/qa/
+/research/
+/implementation/
+/IMPLEMENTATION.md
+.env*
+!.env.example
+*.sqlite*
